@@ -1,0 +1,51 @@
+.home {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 16px 0;
+}
+
+.left,
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.languageSelect,
+.backgroundSelect {
+  width: 160px;
+  background: transparent;
+}
+
+.content {
+  padding: 0;
+}
+
+@media (max-width: 575px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding: 12px 0;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .languageSelect,
+  .backgroundSelect {
+    width: 140px;
+  }
+}

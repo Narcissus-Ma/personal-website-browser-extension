@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Narcissus Website Navigation",
+  "version": "1.0.0",
+  "description": "个人网站导航新标签页扩展",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  }
+}
