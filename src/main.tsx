@@ -8,6 +8,7 @@ import './assets/styles/global.less';
 import { useTheme } from '@/hooks';
 import { ClickEffect, Loading } from './components';
 import { useSiteStore } from './stores/site-store';
+import { useRecentSitesStore } from './stores/recent-sites-store';
 import { useLanguageStore } from './stores/language-store';
 import { useThemeStore } from './stores/theme-store';
 
@@ -25,6 +26,7 @@ const AppRoot: React.FC = () => {
       const siteStore = useSiteStore.getState();
       await Promise.all([
         siteStore.loadFromStorage(),
+        useRecentSitesStore.getState().loadFromStorage(),
         useLanguageStore.getState().hydrate(),
         useThemeStore.getState().hydrate(),
       ]);
